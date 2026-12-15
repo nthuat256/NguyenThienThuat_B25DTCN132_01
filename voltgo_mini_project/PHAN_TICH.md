@@ -1,7 +1,7 @@
 # PHÂN TÍCH VÀ THIẾT KẾ – MINI PROJECT VOLTGO STATION
 
-- **Họ tên:** Nguyễn Thiện Thuật
-- **Lớp:** D25TXCN07-B
+- **Họ tên:** (tự điền)
+- **Lớp:** (tự điền)
 - **Link repository:** https://github.com/nthuat256/NguyenThienThuat_B25DTCN132_01
 - **Máy đo:** AMD EPYC 9V74 80-Core Processor, Linux x86_64
 - **Phiên bản Python:** 3.13.5
